@@ -1,3 +1,5 @@
-Welcome to the FootlooseGrid wiki!
+**footloosegrid.js** 는 JavaScript 로 만든 그리드 툴입니다.
 
-test
+## Index
+
+* [소개](/johngrib/FootlooseGrid/wiki/test)
